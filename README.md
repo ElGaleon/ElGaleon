@@ -20,10 +20,7 @@ Since November 2026 I've been at Akkodis, working on a computer vision platform 
 
 ## Tools I use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,react,vue,ts,nestjs,java,spring,python,fastapi,postgres,mongodb,rabbitmq,docker,kubernetes,nginx,jenkins,prometheus,grafana,flutter,dart&amp;perline=10&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=angular,react,vue,ts,nestjs,java,spring,python,fastapi,postgres,mongodb,rabbitmq,docker,kubernetes,nginx,jenkins,prometheus,grafana,flutter,dart&amp;perline=10&amp;theme=light" alt="Angular, React, Vue.js, TypeScript, NestJS, Java, Spring, Python, FastAPI, PostgreSQL, MongoDB, RabbitMQ, Docker, Kubernetes, NGINX, Jenkins, Prometheus, Grafana, Flutter, Dart">
-</picture>
+
 
 Also WCAG accessibility, Storybook, Knative and native device integrations.
 
