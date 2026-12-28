@@ -19,10 +19,14 @@ Since November 2026 I've been at Akkodis, working on a computer vision platform 
 | [Mirror Room](https://github.com/ElGaleon/super-mario-64-three-js) | The Super Mario 64 mirror room, playable in the browser ([demo](https://supermario64.elgaleon.dev)) | Three.js, TypeScript |
 
 ## Tools I use
+ 
+| Area | Tools |
+| --- | --- |
+| **Frontend** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Angular-Dark.svg" width="44" height="44" alt="Angular" title="Angular"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="44" height="44" alt="React" title="React"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VueJS-Dark.svg" width="44" height="44" alt="Vue.js" title="Vue.js"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="44" height="44" alt="TypeScript" title="TypeScript"> |
+| **Backend** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NestJS-Dark.svg" width="44" height="44" alt="NestJS" title="NestJS"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg" width="44" height="44" alt="Java" title="Java"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Spring-Dark.svg" width="44" height="44" alt="Spring" title="Spring"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="44" height="44" alt="Python" title="Python"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/FastAPI.svg" width="44" height="44" alt="FastAPI" title="FastAPI"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MongoDB.svg" width="44" height="44" alt="MongoDB" title="MongoDB"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/RabbitMQ-Dark.svg" width="44" height="44" alt="RabbitMQ" title="RabbitMQ"> |
+| **DevOps** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="44" height="44" alt="Docker" title="Docker"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kubernetes.svg" width="44" height="44" alt="Kubernetes" title="Kubernetes"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Nginx.svg" width="44" height="44" alt="NGINX" title="NGINX"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Jenkins-Dark.svg" width="44" height="44" alt="Jenkins" title="Jenkins"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Prometheus.svg" width="44" height="44" alt="Prometheus" title="Prometheus"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Grafana-Dark.svg" width="44" height="44" alt="Grafana" title="Grafana"> |
+| **Mobile** | <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Dark.svg" width="44" height="44" alt="Flutter" title="Flutter"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Dark.svg" width="44" height="44" alt="Dart" title="Dart"> |
 
-
-
-Also WCAG accessibility, Storybook, Knative and native device integrations.
 
 ## On GitHub
 
