@@ -8,6 +8,14 @@ Since November 2026 I've been at Akkodis, working on a computer vision platform 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-christiangaleone-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/christiangaleone/)
 [![Email](https://img.shields.io/badge/Email-write_to_me-24292f?style=for-the-badge)](mailto:galeonechristian7@gmail.com)
 
+## Open source highlight
+ 
+### [Feega](https://github.com/andreabuttarelli/feega) · Penpot import
+ 
+[![Stars](https://img.shields.io/github/stars/andreabuttarelli/feega?style=for-the-badge&label=Feega%20stars&color=0d9488)](https://github.com/andreabuttarelli/feega) [![Pull request #4361, merged](https://img.shields.io/badge/PR_%234361-merged-8250df?style=for-the-badge)](https://github.com/andreabuttarelli/feega/pull/4361)
+ 
+Feega is an open source design workspace that writes visual edits straight to your code. I contributed its [first Penpot import](https://github.com/andreabuttarelli/feega/pull/4361), which turns Penpot design tokens and boards into code, with MCP tools so AI agents can read Penpot files too.
+
 ## Selected work
 
 | Project | What it does | Built with |
@@ -17,6 +25,15 @@ Since November 2026 I've been at Akkodis, working on a computer vision platform 
 | [OPSN](https://github.com/ElGaleon/opsn) | Dashboard for family-owned rentals: leases, arrears, cash flow and forecasts | React, TypeScript, FastAPI, SQLite |
 | [Knite](https://github.com/ElGaleon/master-thesis) | Master's thesis: an event-driven Kubernetes operator that used 75% fewer resources than the stateful baseline in a multi-CRD benchmark | K3s, Knative, RabbitMQ, Rust, WebAssembly |
 | [Mirror Room](https://github.com/ElGaleon/super-mario-64-three-js) | The Super Mario 64 mirror room, playable in the browser ([demo](https://supermario64.elgaleon.dev)) | Three.js, TypeScript |
+
+## Team projects
+ 
+Built together with other developers.
+ 
+| Project | What it does | My part | Built with |
+| --- | --- | --- | --- |
+| [ColdStorageService](https://github.com/LEOB3TA/ColdStorageService-Project) | Cold storage warehouse where a robot moves the deliveries | Core storage service, Flutter interfaces and their WebSocket backend | Kotlin, Java, Spring Boot, Flutter |
+| [Samba Deception Generator](https://github.com/LEOB3TA/Samba-deception-component-generator) | Generates decoy Samba servers to improve network security | Code cleanup and refactoring | Python, Docker, Samba |
 
 ## Tools I use
  
